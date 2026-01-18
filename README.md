@@ -92,5 +92,5 @@ Le projet met en œuvre :
 ## 👤 Author
 
 **Léonard TALA KAFFO**  
-Data Analyst / Analytics Engineer  
+Analytics Engineer / Data Analyst  
 Projet réalisé sur **Microsoft Fabric**
